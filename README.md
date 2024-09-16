@@ -18,6 +18,8 @@ BountyHunters 是一个开源项目，旨在为 Spigot 服务器提供一体化�
 **如果您需要任何与插件相关的帮助，请开启一个问题票，我不使用 Spigot 插件讨论区。** Wiki 中介绍了主要的插件功能以及主要的 API 方法和类，请在开启问题之前查阅一下，确保问题没有您正在寻找的答案。
 
 报告错误和提出功能建议也是保持项目活跃的重要方式！
+> [!CAUTION]  
+> This branch is only for personal development, study and research. Please do not use any attachments directly. The author is not responsible for any problems with the source attachments.
 # Statement
 
 > [!CAUTION]  
